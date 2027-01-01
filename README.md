@@ -1,8 +1,8 @@
 # Increased Wallet Security
 
 A desktop wallet for Parano1d with its own full node. Planned: a modern
-interface, named wallets, 24-word backups, required encryption for new wallets
-and auto-lock.
+interface, named wallets, 24-word backups, optional password encryption with
+auto-lock, and, if a password is set, an optional passphrase as a 25th word.
 
 **Status: work in progress.** This project is being built from January 1 to 14,
 2027 for the Parano1d hackathon BEYONDQUANTUM. Source code and setup
